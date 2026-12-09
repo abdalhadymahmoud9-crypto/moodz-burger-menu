@@ -1,0 +1,85 @@
+القسم,اسم الصنف,المكونات,السعر
+BURGERS,بيكون,برجر مودز الصافي مع بيف بيكون وشيدر صوص,
+BURGERS,تشيزي,برجر مودز الكلاسيكي مع صوص الشيدر,
+BURGERS,سموكد,برجر صافي مع سموكد تركي وشيدر,
+BURGERS,ماما ميا,برجر مودز مع بيف بيكون وموتزاريلا ستيكس وكوكتيل صوص,
+BURGERS,مارشميلو,برجر مع مشروم فريش و بيف بيكون ساندوتش مميز جدا,
+BURGERS,مكسيكي,برجر مع دوريتوس و صوص التاي تشيلي,
+QUESADILLA,كساديا ستيك,شرايح بيف ستيك مع موتزريلا ، خضروات مكرملة وسموكد صوص,99
+QUESADILLA,كساديا فاهيتا,فاهيتا الدجاج علي طريقة مودز مع مكس تشيز,89
+QUESADILLA,كساديا زنجر,قطع ستريس موودز مع تركي ، تاي تشيلي ، مكس تشيز,99
+QUESADILLA,كساديا برجر,بيف برجر مع مكس تشيز وكابوتشا وخيار مخلل وبصل,99
+QUESADILLA,كساديا ميلانو,هوت دوج مع الموتزاريلا والخضروات على طريقة ميلانو,99
+QUESADILLA,كساديا فرايز,فرايز ومكس تشيز,69
+HOTDOG,كلاسيك دوج,,90
+HOTDOG,بيكون دوج,,99
+HOTDOG,مكسيكان دوج,,95
+HOTDOG,بيف تشيلي دوج,,110
+SIGNATURES MADE IN MOODZ,خوليو,اول برجر طرب في مصر من ٢٠١٥، برجر ملفوف بمنديل طرب,
+SIGNATURES MADE IN MOODZ,برجابالوزا,برجر صافي مع ستربس وبيف بيكون وشيدر وتاي تشيلي,
+SIGNATURES MADE IN MOODZ,بومبا,برجر صافي محشي شيدر مع البيف بيكون واكسترا شيدر وBBQ,
+SIGNATURES MADE IN MOODZ,سام دار,اول مكس فرايد تشيكن مع برجر في مصر من ٢٠١٦ مكس يمزجك,
+SIGNATURES MADE IN MOODZ,موودز باشا,بيف برجر مع فرايد تشيكن محشية بالشيدر الأمريكي، تركي مدخن وصوص الكوكتيل,
+FRIED CHICKEN FRESH DAILY MADE,ماما ميا,كريسبي مع سموكد تركي، موتزريلا ستيكس، كوكتيل صوص وشيدر,
+FRIED CHICKEN FRESH DAILY MADE,رانشيلو,صدور الكرسبي مع بيف بيكون وكريمي رانش صوص,
+FRIED CHICKEN FRESH DAILY MADE,كتكوت,صدور البانكو تشكين المميزة مع تركي وكوكتيل صوص شيدر,
+FRIED CHICKEN FRESH DAILY MADE,تيندرز,ستربس مع ميكس صوصات سناكس مع تركي وشيدر وهالبيو,ASK
+FRIED CHICKEN FRESH DAILY MADE,مزة,كرسبي موودز محشي بالشيدر التركي المدخن وصوص الكوكتيل,
+PHILLY'S STEAK,فيلي اوريجينال,,115
+PHILLY'S STEAK,فيلي انيمال ستايل,,120
+PHILLY'S STEAK,فيلي مشروم,,125
+PHILLY'S STEAK,تشيكن فاهيتا,,110
+PIZZA,تشيكن رانش,,
+PIZZA,كريسبي رانش,,
+PIZZA,تشيكن ميكس,,
+PIZZA,تشيكن باربيكيو,,
+PIZZA,مارجريتا,,
+PIZZA,ميكس تشيز,,
+PIZZA,ستيك,,
+PIZZA,بطارخ,,
+PASTA,نجريسكو فراخ,,175
+PASTA,نجريسكو ستيك,,199
+PASTA,نجريسكو بطارخ,,359
+NAPOLITANA,تشيكن رانش,,199
+NAPOLITANA,تشيكن باربيكيو,,199
+NAPOLITANA,مارجريتا,,139
+NAPOLITANA,ميكس تشيز,,199
+NAPOLITANA,فيليز ستيك,,229
+AMSTERDAM FRIES,كاتشب و مايونيز,,70
+AMSTERDAM FRIES,شيز,,55
+AMSTERDAM FRIES,توابل,,45
+AMSTERDAM FRIES,بيف و شيز,,80
+AMSTERDAM FRIES,كريمي رانش,,55
+AMSTERDAM FRIES,الف جزيرة,,55
+AMSTERDAM FRIES,جبنة و الف جزيرة,,70
+AMSTERDAM FRIES,تاي تشيلي,,55
+GRILLED TOAST,بسطرمة,,75
+GRILLED TOAST,ميكس تشيز,,75
+GRILLED TOAST,تركي,,75
+GRILLED TOAST,فاهيتا فراخ,,90
+GRILLED TOAST,ستيك,,99
+GRILLED TOAST,كريمي كافيار,,135
+GRILLED TOAST,بطارخ,,249
+MAD MAX,ستريس,,169
+MAD MAX,صواريخ,,179
+MAD MAX,فاهيتا,,139
+MAD MAX,ماد ماكس,,149
+MAD MAX,ستيك,,160
+MAD MAX,انيمال ستايل,,150
+MAD MAX,كوكو واوا,,165
+OMELETTE,اومليت بسطرمة,,65
+OMELETTE,اومليت تركي,,65
+OMELETTE,اومليت تشيزي,,65
+OMELETTE,اومليت بيف تشيلي,,75
+SALADS,تونر سالاد,,119
+SALADS,فاهيتا سالاد,,119
+SALADS,تيندر سالاد,,119
+SALADS,سيزر سالاد,,124
+SALADS,كول سلو,,39
+KIDS MEALS,برجرينو,,110
+KIDS MEALS,تشيكن برجرينو,,95
+KIDS MEALS,كوكو ميل,,150
+SWEETS / DRINKS,وافل,,80
+SWEETS / DRINKS,قلابيط,,75
+SWEETS / DRINKS,مياة,,12
+SWEETS / DRINKS,مشروب غازي,,26
